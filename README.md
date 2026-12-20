@@ -51,6 +51,8 @@
 
 - [EverArt](https://github.com/modelcontextprotocol/servers/tree/main/src/everart) - AI image generation using various models.
 
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Free, no-registration model and documentation discovery for a privacy-focused AI router, including uncensored models and abliterated routes.
+
 ## Cloud & Infrastructure
 
 - [AWS KB Retrieval](https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval-server) - Retrieval from AWS Knowledge Base using Bedrock Agent Runtime.
