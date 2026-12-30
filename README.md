@@ -50,6 +50,7 @@
 ## AI & ML
 
 - [EverArt](https://github.com/modelcontextprotocol/servers/tree/main/src/everart) - AI image generation using various models.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures a supplied AI response and returns signals with their provenance and availability.
 
 ## Cloud & Infrastructure
 
