@@ -62,6 +62,7 @@
 
 ## Search
 
+- [Altworthy](https://altworthy.com/agents) - Find alternatives to Big Tech apps and check who owns them.
 - [Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - Web and local search using Brave's Search API.
 
 ---
